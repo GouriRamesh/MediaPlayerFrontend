@@ -1,0 +1,12 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  font-family: "Libre Baskerville", serif;
+}
+
+@media (max-width:600px){
+  .hide{
+    display: none;
+  }
+
+}
