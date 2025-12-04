@@ -55,7 +55,7 @@ function Watchhistory() {
           <tbody>
             
              {allVideo?.map((item,index)=>(<tr>
-              <td>{index+1}</td>//index was given instead of id bcz id stores the orderthe vedio gets stored in the local server
+              <td>{index+1}</td>
               <td>{item.caption}</td>
               <td><Link to={item.url} target='_blank'>{item.url}</Link></td>
               <td>{item.timeStamp}</td>
